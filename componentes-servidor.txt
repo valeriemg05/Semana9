@@ -1,0 +1,14 @@
+Sistema operativo:
+- Provee los recursos básicos de hardware y gestiona la ejecución de procesos, permitiendo que Node.js se ejecute de manera estable.
+
+Node.js:
+- Entorno de ejecución de JavaScript en el servidor que permite crear aplicaciones web con alto rendimiento y un modelo de I/O no bloqueante.
+
+Aplicación server.js:
+- Contiene la lógica de la API, define rutas y controla la respuesta a las solicitudes HTTP del cliente.
+
+Puerto:
+- Canal de comunicación (ej. 3000) donde el proceso escucha peticiones entrantes; es esencial para que los clientes puedan conectar con el servidor.
+
+Logs:
+- Registros que capturan eventos, errores y actividades del servidor, facilitando el monitoreo y la depuración.

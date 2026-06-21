@@ -1,0 +1,13 @@
+Al ejecutar el comando `node server.js` se inicia el proceso de Node.js que interpreta el archivo `server.js`.
+
+- En la terminal aparece el mensaje: "Servidor ejecutándose en puerto 3000".
+- La aplicación queda escuchando solicitudes HTTP en el puerto 3000.
+- Al abrir en el navegador la ruta raíz `http://localhost:3000` se muestra el texto "Servidor activo y funcionando".
+- Al acceder a `http://localhost:3000/estado` se recibe un JSON con el estado del servidor:
+  ```json
+  {
+    "estado": "Servidor funcionando",
+    "servicio": "API comunitaria"
+  }
+  ```
+- Cada petición queda registrada en la salida estándar del proceso (si se añadiera middleware de logs).

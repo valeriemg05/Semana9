@@ -1,0 +1,9 @@
+Es fundamental que las plataformas tecnológicas que utilizan las comunidades funcionen de manera estable y segura en un servidor porque:
+1. Garantiza la disponibilidad continua de los servicios, permitiendo que los usuarios accedan a la información y herramientas sin interrupciones.
+2. Previene la pérdida de datos y protege la integridad de la información sensible que se maneja en la comunidad.
+3. Reduce vulnerabilidades y ataques al mantener actualizados los componentes del servidor y aplicar buenas prácticas de seguridad.
+4. Mejora la confianza de los miembros de la comunidad al saber que el entorno es confiable y está bajo control.
+5. Facilita el mantenimiento y monitoreo, lo que permite detectar rápidamente problemas de rendimiento o errores.
+6. Permite escalar los servicios de forma predecible cuando la comunidad crece, evitando cuellos de botella.
+7. Contribuye a una experiencia de usuario positiva, ya que respuestas rápidas y estables aumentan la satisfacción.
+8. Soporta la colaboración y la interacción en tiempo real, esencial para dinámicas comunitarias activas.
